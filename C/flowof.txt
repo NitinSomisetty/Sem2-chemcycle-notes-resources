@@ -1,0 +1,8 @@
+do apna college folders based on the topics, don't forget notes
+refer CS-C folder **IMPORTANT**
+do mcq's
+annotated pesu notes read
+look at sololearn too for basics
+practice codes from GitHub of sbq and hri adn a drive link starred with class codes
+look through anurags notes and consider it important
+GENERAL ORDER: Sololearn -> Apna klg -> PESU notes -> Clg codes -> MCQ's ->Lab programs -> QB/QA

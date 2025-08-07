@@ -1,0 +1,14 @@
+refer to the notes of student first and if needed refer to pesu slides for theory. 
+then do cw problems(unfinished part ones in spiral assignment book)
+do assignment questions from documented spiral notebook
+QB and QA also document in the same book during isa (couldn't do now)
+do mcq's ( stuff in spiral nbk)
+not all questions done in nbk are from cw problems that's why take friend's notes & read it before exam.
+refer to normal table printout
+
+REVISE:
+Normal approximations CW problems(31,32,33,34) answers in spiral book
+ASSIGNMENT Q's from spiral book and mcq done
+Learn derivations and proofs(from those notes) -> Mean Variance of Binomial/Exponential, Deriving CDF For all types. 
+remember mean variance and X~(  ) for all types see rough book
+do qb/qa
